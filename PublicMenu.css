@@ -1,0 +1,254 @@
+.public-menu-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(22, 224, 181, 0.08), transparent 35%),
+    #070b11;
+  color: #ffffff;
+  padding: 30px 20px;
+}
+
+.public-menu-header {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.public-menu-logo {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.public-menu-logo span {
+  color: #16e0b5;
+}
+
+.public-menu-header p {
+  margin-top: 8px;
+  color: #8b97a8;
+  font-size: 14px;
+}
+
+.public-menu-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.public-menu-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.public-menu-title span {
+  color: #16e0b5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.public-menu-title h1 {
+  margin: 10px 0 8px;
+  font-size: 42px;
+}
+
+.public-menu-title p {
+  color: #8b97a8;
+  margin: 0;
+}
+
+.public-menu-categories {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.public-menu-categories button {
+  background: #0c121a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.public-menu-categories button:hover {
+  border-color: #16e0b5;
+  color: #16e0b5;
+}
+
+.public-menu-items {
+  display: grid;
+  gap: 14px;
+}
+
+.public-menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  background: #0c121a;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.public-menu-item h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.public-menu-item strong {
+  color: #16e0b5;
+  white-space: nowrap;
+  font-size: 17px;
+}
+
+.public-menu-empty,
+.public-menu-loading,
+.public-menu-error {
+  max-width: 600px;
+  margin: 100px auto;
+  text-align: center;
+  color: #8b97a8;
+}
+
+.public-menu-error h2 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.public-menu-footer {
+  max-width: 900px;
+  margin: 50px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  text-align: center;
+  color: #6f7b8c;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .public-menu-page {
+    padding: 22px 14px;
+  }
+
+  .public-menu-title h1 {
+    font-size: 34px;
+  }
+
+  .public-menu-item {
+    padding: 16px;
+  }
+
+  .public-menu-item h3 {
+    font-size: 16px;
+  }
+
+  .public-menu-item strong {
+    font-size: 15px;
+  }
+}
+
+.public-menu-item-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.public-menu-item-image {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.public-menu-item-info h3 {
+  margin: 0;
+}
+
+.public-menu-item {
+  gap: 16px;
+}
+
+@media (max-width: 480px) {
+  .public-menu-item-image {
+    width: 58px;
+    height: 58px;
+  }
+}
+
+/* Public menu item layout */
+.public-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  min-height: 100px;
+  border-radius: 16px;
+}
+
+/* Product image */
+.public-menu-item-image {
+  width: 76px;
+  height: 76px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+  border: 1px solid rgba(22, 224, 181, 0.15);
+}
+
+/* Product details */
+.public-menu-item-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+.public-menu-item-info h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* Product price */
+.public-menu-item > strong {
+  color: #16e0b5;
+  font-size: 15px;
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .public-menu-item {
+    padding: 12px;
+    gap: 10px;
+    min-height: 84px;
+  }
+
+  .public-menu-item-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+  }
+
+  .public-menu-item-info {
+    gap: 10px;
+  }
+
+  .public-menu-item-info h3 {
+    font-size: 14px;
+  }
+
+  .public-menu-item > strong {
+    font-size: 13px;
+  }
+}

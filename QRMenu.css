@@ -1,0 +1,875 @@
+/* =========================
+   COREPULSE QR MENU
+========================= */
+
+.cp-qr-page {
+  min-height: 100vh;
+  background: #070b11;
+  color: #ffffff;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.cp-qr-topbar {
+  min-height: 72px;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  background: #090e15;
+}
+
+.cp-qr-back {
+  border: none;
+  background: transparent;
+  color: #8f9aa6;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.cp-qr-back:hover {
+  color: #16e0b5;
+}
+
+.cp-qr-brand {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.cp-qr-brand > span:first-child {
+  color: #16e0b5;
+  margin-right: 5px;
+}
+
+.cp-qr-brand > span:last-child {
+  color: #16e0b5;
+}
+
+/* =========================
+   PAGE CONTENT
+========================= */
+
+.cp-qr-content {
+  width: 100%;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 45px 30px 70px;
+  box-sizing: border-box;
+}
+
+.cp-qr-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+.cp-qr-label {
+  margin-bottom: 10px;
+  color: #16e0b5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.cp-qr-header h1 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.25;
+  letter-spacing: -0.8px;
+}
+
+.cp-qr-header p {
+  margin: 10px 0 0;
+  color: #7d8894;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cp-qr-status {
+  flex-shrink: 0;
+  padding: 9px 13px;
+  border: 1px solid rgba(22, 224, 181, 0.16);
+  border-radius: 8px;
+  background: rgba(22, 224, 181, 0.07);
+  color: #16e0b5;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* =========================
+   FORM AND CARDS
+========================= */
+
+.cp-qr-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.cp-qr-card {
+  min-width: 0;
+  padding: 26px;
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+  background: #0c121a;
+}
+
+.cp-qr-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.cp-qr-card-header h2 {
+  margin: 0 0 7px;
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+.cp-qr-card-header p {
+  margin: 0;
+  color: #71808d;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================
+   MANAGE MENUS
+========================= */
+
+.cp-qr-visits {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+  color: #8f9aa6;
+  font-size: 13px;
+}
+
+.cp-qr-visits strong {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.cp-qr-category-input {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+}
+
+.cp-qr-category-input input,
+.cp-qr-category-input select,
+.cp-qr-item-row input {
+  min-width: 0;
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 9px;
+  outline: none;
+  background: #090e15;
+  color: #ffffff;
+  font-family: inherit;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.cp-qr-category-input input,
+.cp-qr-category-input select {
+  min-height: 44px;
+  padding: 12px 14px;
+}
+
+.cp-qr-category-input input {
+  flex: 1;
+  width: 100%;
+}
+
+.cp-qr-category-input select {
+  width: 100%;
+  max-width: 300px;
+  cursor: pointer;
+}
+
+.cp-qr-category-input input:focus,
+.cp-qr-category-input select:focus,
+.cp-qr-item-row input:focus {
+  border-color: rgba(22, 224, 181, 0.45);
+  box-shadow: 0 0 0 3px rgba(22, 224, 181, 0.06);
+}
+
+.cp-qr-category-input input::placeholder,
+.cp-qr-item-row input::placeholder {
+  color: #71808d;
+}
+
+.cp-qr-category-input button,
+.cp-qr-add-item {
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid rgba(22, 224, 181, 0.2);
+  border-radius: 9px;
+  background: rgba(22, 224, 181, 0.07);
+  color: #16e0b5;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.cp-qr-category-input button:hover,
+.cp-qr-add-item:hover {
+  background: rgba(22, 224, 181, 0.13);
+  border-color: rgba(22, 224, 181, 0.4);
+}
+
+.cp-qr-add-item:hover {
+  transform: translateY(-1px);
+}
+
+/* =========================
+   CATEGORIES
+========================= */
+
+.cp-qr-category-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 16px;
+}
+
+.cp-qr-category-tag {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 10px 8px 12px;
+  border: 1px solid rgba(22, 224, 181, 0.13);
+  border-radius: 8px;
+  background: rgba(22, 224, 181, 0.06);
+  color: #dce3ea;
+  font-size: 12px;
+}
+
+.cp-qr-category-tag button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: none;
+  background: transparent;
+  color: #697582;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.cp-qr-category-tag button:hover {
+  color: #ff6b6b;
+}
+
+/* =========================
+   MENU ITEMS
+========================= */
+
+.cp-qr-items {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cp-qr-item-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 130px 130px 42px;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  background: #0a1017;
+}
+
+.cp-qr-item-row > input {
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  padding: 12px 14px;
+  font-size: 13px;
+}
+
+/* Image upload button
+   Works with .cp-qr-image-upload in QRMenu.jsx */
+
+.cp-qr-image-upload {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px dashed rgba(22, 224, 181, 0.3);
+  border-radius: 9px;
+  background: rgba(22, 224, 181, 0.04);
+  color: #16e0b5;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.cp-qr-image-upload:hover {
+  border-color: rgba(22, 224, 181, 0.6);
+  background: rgba(22, 224, 181, 0.09);
+}
+
+.cp-qr-image-upload input[type="file"] {
+  display: none;
+}
+
+/* Image preview */
+
+.cp-qr-image-preview {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding-top: 2px;
+}
+
+.cp-qr-image-preview img {
+  display: block;
+  width: 90px;
+  height: 90px;
+  max-width: 100%;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 10px;
+  background: #090e15;
+}
+
+/* Remove item */
+
+.cp-qr-remove-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 46px;
+  padding: 0;
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 9px;
+  background: transparent;
+  color: #8f9aa6;
+  font-size: 20px;
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.cp-qr-remove-item:hover:not(:disabled) {
+  border-color: rgba(255, 107, 107, 0.3);
+  background: rgba(255, 107, 107, 0.05);
+  color: #ff6b6b;
+}
+
+.cp-qr-remove-item:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* =========================
+   SAVE ACTIONS
+========================= */
+
+.cp-qr-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.cp-qr-message {
+  color: #16e0b5;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.cp-qr-save {
+  min-height: 46px;
+  margin-left: auto;
+  padding: 13px 24px;
+  border: none;
+  border-radius: 9px;
+  background: #16e0b5;
+  color: #06100d;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.cp-qr-save:hover:not(:disabled) {
+  box-shadow: 0 0 22px rgba(22, 224, 181, 0.2);
+  transform: translateY(-1px);
+}
+
+.cp-qr-save:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =========================
+   LOADING
+========================= */
+
+.cp-qr-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #16e0b5;
+  font-size: 14px;
+}
+
+/* =========================
+   PUBLIC QR CODE
+========================= */
+
+.cp-qr-public-card {
+  position: relative;
+  overflow: hidden;
+  margin-top: 22px;
+}
+
+.cp-qr-public-card::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: rgba(22, 224, 181, 0.04);
+  pointer-events: none;
+}
+
+.cp-qr-public-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.cp-qr-public-content {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+/* QR BOX */
+
+.cp-qr-code-wrap {
+  width: 230px;
+  height: 230px;
+  padding: 14px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.3);
+}
+
+.cp-qr-code-wrap svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* PUBLIC MENU INFO */
+
+.cp-qr-public-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.cp-qr-public-info::before {
+  content: "PUBLIC MENU";
+  display: block;
+  margin-bottom: 10px;
+  color: #16e0b5;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+/* PUBLIC URL */
+
+.cp-qr-url-box {
+  width: 100%;
+  padding: 13px 14px;
+  box-sizing: border-box;
+  border: 1px solid rgba(22, 224, 181, 0.14);
+  border-radius: 10px;
+  background: #090e15;
+  color: #16e0b5;
+  font-size: 12px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  margin-bottom: 14px;
+}
+
+/* QR BUTTONS */
+
+.cp-qr-public-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cp-qr-link-btn,
+.cp-qr-download-btn {
+  min-height: 40px;
+  padding: 11px 16px;
+  box-sizing: border-box;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.cp-qr-link-btn {
+  border: 1px solid rgba(22, 224, 181, 0.22);
+  background: rgba(22, 224, 181, 0.08);
+  color: #16e0b5;
+}
+
+.cp-qr-link-btn:hover {
+  border-color: rgba(22, 224, 181, 0.4);
+  background: rgba(22, 224, 181, 0.15);
+  transform: translateY(-1px);
+}
+
+.cp-qr-download-btn {
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.04);
+  color: #dce3ea;
+}
+
+.cp-qr-download-btn:hover {
+  border-color: rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-1px);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .cp-qr-content {
+    max-width: 800px;
+    padding: 38px 24px 55px;
+  }
+
+  .cp-qr-card {
+    padding: 23px;
+  }
+
+  .cp-qr-item-row {
+    grid-template-columns: minmax(0, 1fr) 110px 120px 40px;
+    gap: 9px;
+    padding: 12px;
+  }
+
+  .cp-qr-public-content {
+    gap: 24px;
+  }
+
+  .cp-qr-code-wrap {
+    width: 210px;
+    height: 210px;
+  }
+}
+
+/* Space below the menu selector */
+.cp-qr-category-input:has(select) {
+  margin-top: 22px;
+  margin-bottom: 8px;
+}
+
+/* Space between Manage Menus and Categories */
+.cp-qr-content > .cp-qr-card:first-child {
+  margin-bottom: 4px;
+}
+
+/* Clear separation between form sections */
+.cp-qr-form {
+  gap: 24px;
+}
+.cp-qr-content > section.cp-qr-card {
+  margin-bottom: 24px;
+}
+
+.cp-qr-content > form.cp-qr-form {
+  margin-top: 0;
+}
+
+.cp-qr-content > form.cp-qr-form > section.cp-qr-card:first-child {
+  margin-top: 0;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+  .cp-qr-topbar {
+    min-height: 64px;
+    padding: 0 18px;
+  }
+
+  .cp-qr-brand {
+    font-size: 18px;
+  }
+
+  .cp-qr-content {
+    padding: 30px 16px 45px;
+  }
+
+  .cp-qr-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 25px;
+  }
+
+  .cp-qr-header h1 {
+    font-size: 28px;
+  }
+
+  .cp-qr-header p {
+    font-size: 13px;
+  }
+
+  .cp-qr-card {
+    padding: 19px;
+    border-radius: 12px;
+  }
+
+  .cp-qr-card-header {
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .cp-qr-card-header h2 {
+    font-size: 17px;
+  }
+
+  .cp-qr-card-header p {
+    font-size: 12px;
+  }
+
+  .cp-qr-add-item {
+    min-height: 38px;
+    padding: 0 11px;
+    font-size: 11px;
+  }
+
+  .cp-qr-category-input {
+    gap: 8px;
+  }
+
+  .cp-qr-category-input input,
+  .cp-qr-category-input select {
+    min-width: 0;
+    font-size: 13px;
+  }
+
+  .cp-qr-category-input button {
+    padding: 0 13px;
+  }
+
+  .cp-qr-item-row {
+    grid-template-columns: minmax(0, 1fr) 88px;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .cp-qr-item-row > input:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .cp-qr-item-row > input:nth-child(2) {
+    grid-column: 1;
+  }
+
+  .cp-qr-image-upload {
+    grid-column: 2;
+    min-height: 44px;
+    padding: 8px 5px;
+    font-size: 11px;
+  }
+
+  .cp-qr-image-preview {
+    grid-column: 1 / -1;
+  }
+
+  .cp-qr-image-preview img {
+    width: 76px;
+    height: 76px;
+  }
+
+  .cp-qr-remove-item {
+    grid-column: 1 / -1;
+    width: 100%;
+    height: 38px;
+  }
+
+  .cp-qr-actions {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .cp-qr-save {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .cp-qr-public-card {
+    margin-top: 22px;
+  }
+
+  .cp-qr-public-content {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+  }
+
+  .cp-qr-code-wrap {
+    width: 220px;
+    height: 220px;
+    margin: 0 auto;
+  }
+
+  .cp-qr-public-actions {
+    flex-direction: column;
+  }
+
+  .cp-qr-link-btn,
+  .cp-qr-download-btn {
+    width: 100%;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 420px) {
+  .cp-qr-topbar {
+    padding: 0 12px;
+  }
+
+  .cp-qr-back {
+    font-size: 11px;
+  }
+
+  .cp-qr-brand {
+    font-size: 16px;
+  }
+
+  .cp-qr-content {
+    padding: 25px 12px 35px;
+  }
+
+  .cp-qr-header h1 {
+    font-size: 25px;
+  }
+
+  .cp-qr-card {
+    padding: 15px;
+  }
+
+  .cp-qr-card-header {
+    gap: 8px;
+  }
+
+  .cp-qr-add-item {
+    padding: 0 9px;
+    font-size: 10px;
+  }
+
+  .cp-qr-category-input {
+    flex-wrap: wrap;
+  }
+
+  .cp-qr-category-input select {
+    max-width: 100%;
+  }
+
+  .cp-qr-item-row {
+    grid-template-columns: minmax(0, 1fr) 78px;
+    gap: 8px;
+    padding: 9px;
+  }
+
+  .cp-qr-item-row > input {
+    padding: 11px;
+    font-size: 12px;
+  }
+
+  .cp-qr-image-upload {
+    font-size: 10px;
+  }
+
+  .cp-qr-code-wrap {
+    width: 200px;
+    height: 200px;
+    padding: 12px;
+  }
+}

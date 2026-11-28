@@ -1,0 +1,347 @@
+/* CorePulse Payments */
+.cp-payments-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(22, 224, 181, 0.045),
+      transparent 45%
+    ),
+    #070b11;
+  color: #f5f7fa;
+}
+
+/* Header */
+.cp-payments-header {
+  min-height: 72px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #202d3b;
+  background: #090e15;
+}
+
+.cp-payments-back {
+  padding: 10px 15px;
+  border: 1px solid #263746;
+  border-radius: 9px;
+  background: #101923;
+  color: #16e0b5;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+}
+
+.cp-payments-back:hover {
+  background: #142722;
+  border-color: #16e0b5;
+}
+
+.cp-payments-brand {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.cp-payments-brand span {
+  color: #16e0b5;
+}
+
+/* Main content */
+.cp-payments-content {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+  padding: 48px 0 70px;
+}
+
+.cp-payments-heading {
+  margin-bottom: 30px;
+}
+
+.cp-payments-eyebrow {
+  color: #16e0b5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.cp-payments-heading h1 {
+  margin: 12px 0 9px;
+  font-size: clamp(30px, 4vw, 40px);
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+
+.cp-payments-heading p {
+  margin: 0;
+  color: #94a3b5;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Summary cards */
+.cp-payments-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 26px;
+}
+
+.cp-payments-summary-card {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #263746;
+  border-radius: 14px;
+  background: #0e1621;
+  transition:
+    border-color 0.2s,
+    transform 0.2s;
+}
+
+.cp-payments-summary-card:hover {
+  border-color: #36524f;
+  transform: translateY(-2px);
+}
+
+.cp-payments-summary-card > span {
+  display: block;
+  color: #94a3b5;
+  font-size: 13px;
+}
+
+.cp-payments-summary-card strong {
+  display: block;
+  margin-top: 15px;
+  color: #16e0b5;
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 800;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.cp-payments-summary-card small {
+  display: block;
+  margin-top: 9px;
+  color: #8292a4;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Transaction history */
+.cp-payments-history {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #263746;
+  border-radius: 15px;
+  background: #0c131d;
+}
+
+.cp-payments-history-heading {
+  padding: 23px 25px;
+  border-bottom: 1px solid #263746;
+}
+
+.cp-payments-history-heading h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 750;
+}
+
+.cp-payments-history-heading p {
+  margin: 7px 0 0;
+  color: #8e9eb0;
+  font-size: 12px;
+}
+
+/* Table */
+.cp-payments-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.cp-payments-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.cp-payments-table th {
+  padding: 15px 24px;
+  background: #101923;
+  color: #8fa0b2;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cp-payments-table td {
+  padding: 18px 24px;
+  border-top: 1px solid #202d3b;
+  color: #c9d3df;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.cp-payments-table tbody tr {
+  transition: background 0.2s;
+}
+
+.cp-payments-table tbody tr:hover {
+  background: rgba(22, 224, 181, 0.025);
+}
+
+.cp-payment-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cp-payment-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border: 1px solid #263d40;
+  border-radius: 10px;
+  background: rgba(22, 224, 181, 0.08);
+  color: #16e0b5;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.cp-payment-name > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cp-payment-name strong {
+  color: #f1f5f9;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cp-payment-name small {
+  color: #8494a6;
+  font-size: 11px;
+}
+
+.cp-payment-amount {
+  color: #16e0b5 !important;
+  font-weight: 750;
+}
+
+/* Payment status */
+.cp-payment-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  border: 1px solid #344252;
+  border-radius: 20px;
+  background: #17212c;
+  color: #bdc9d7;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.cp-payment-status.paid {
+  border-color: rgba(22, 224, 181, 0.2);
+  background: rgba(22, 224, 181, 0.09);
+  color: #16e0b5;
+}
+
+.cp-payment-status.pending {
+  border-color: rgba(245, 184, 76, 0.2);
+  background: rgba(245, 184, 76, 0.08);
+  color: #f5b84c;
+}
+
+.cp-payment-status.failed {
+  border-color: rgba(255, 110, 110, 0.2);
+  background: rgba(255, 110, 110, 0.08);
+  color: #ff8585;
+}
+
+/* Empty, loading and error messages */
+.cp-payments-message {
+  padding: 42px 24px;
+  color: #9aabba;
+  font-size: 13px;
+  text-align: center;
+}
+
+.cp-payments-message.error {
+  color: #ff8585;
+}
+
+.cp-payments-footer {
+  margin-top: 20px;
+  color: #8191a3;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 760px) {
+  .cp-payments-content {
+    width: 92%;
+    padding: 34px 0 48px;
+  }
+
+  .cp-payments-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .cp-payments-summary-card {
+    padding: 18px;
+  }
+
+  .cp-payments-summary-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .cp-payments-table th,
+  .cp-payments-table td {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cp-payments-header {
+    min-height: 66px;
+    padding: 0 4%;
+  }
+
+  .cp-payments-brand {
+    font-size: 18px;
+  }
+
+  .cp-payments-back {
+    padding: 9px 11px;
+    font-size: 12px;
+  }
+
+  .cp-payments-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-payments-summary-card:last-child {
+    grid-column: auto;
+  }
+
+  .cp-payments-summary-card strong {
+    font-size: 28px;
+  }
+
+  .cp-payments-history-heading {
+    padding: 19px;
+  }
+}

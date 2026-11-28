@@ -1,0 +1,108 @@
+.register-page {
+  min-height: 100vh;
+  background: #070b11;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  flex-direction: column;
+}
+
+.register-container {
+  width: 100%;
+  max-width: 460px;
+}
+.register-container {
+  background: #0d141d;
+  border: 1px solid #1d2a35;
+  border-radius: 18px;
+  padding: 40px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+.register-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.register-container label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #cbd5e1;
+  margin-top: 8px;
+}
+
+.register-container input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #263442;
+  border-radius: 10px;
+  background: #111a24;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+.register-container input:focus {
+  border-color: #16e0b5;
+  box-shadow: 0 0 0 3px rgba(22, 224, 181, 0.12);
+}
+.register-container button[type="submit"] {
+  margin-top: 18px;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background: #16e0b5;
+  color: #06110f;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.register-container button[type="submit"]:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.register-container button[type="button"] {
+  margin-top: 10px;
+  padding: 12px;
+  border: 1px solid #263442;
+  border-radius: 10px;
+  background: transparent;
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.register-container button[type="button"]:hover {
+  border-color: #16e0b5;
+  color: #16e0b5;
+}
+
+.register-container p {
+  margin: 8px 0 0;
+  color: #ff6b6b;
+  font-size: 13px;
+}
+
+.register-page-logo {
+  text-align: center;
+  margin-bottom: 28px;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #ffffff;
+}
+
+.register-page-logo > span:first-child {
+  color: #16e0b5;
+  margin-right: 5px;
+}
+
+.register-page-logo span:last-child {
+  color: #16e0b5;
+}

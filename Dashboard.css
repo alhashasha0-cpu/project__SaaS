@@ -1,0 +1,502 @@
+.cp-dashboard-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  background: #070b11;
+  color: #ffffff;
+  font-family: inherit;
+}
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+.cp-dashboard-sidebar {
+  width: 250px;
+  min-height: 100vh;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  background: #090e15;
+  border-right: 1px solid rgba(255, 255, 255, 0.07);
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.cp-dashboard-logo {
+  padding: 0 12px 32px;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #ffffff;
+}
+
+.cp-dashboard-logo > span:first-child {
+  color: #16e0b5;
+  margin-right: 5px;
+}
+
+.cp-dashboard-logo > span:last-child {
+  color: #16e0b5;
+}
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+.cp-dashboard-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cp-dashboard-nav-item {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: #7d8894;
+  text-align: left;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cp-dashboard-nav-item:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.cp-dashboard-nav-item.active {
+  color: #16e0b5;
+  background: rgba(22, 224, 181, 0.08);
+  border-color: rgba(22, 224, 181, 0.12);
+}
+
+/* =====================================================
+   LOGOUT
+===================================================== */
+
+.cp-dashboard-logout {
+  margin-top: auto;
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 9px;
+  background: transparent;
+  color: #8f9aa6;
+  text-align: left;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cp-dashboard-logout:hover {
+  color: #ff6b6b;
+  border-color: rgba(255, 107, 107, 0.2);
+  background: rgba(255, 107, 107, 0.05);
+}
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.cp-dashboard-content {
+  flex: 1;
+  min-width: 0;
+  padding: 42px 48px;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.cp-dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.cp-dashboard-label {
+  margin-bottom: 9px;
+  color: #16e0b5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.cp-dashboard-header h1 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  color: #ffffff;
+}
+
+.cp-dashboard-header p {
+  margin: 10px 0 0;
+  color: #7d8894;
+  font-size: 14px;
+}
+
+/* =====================================================
+   PROFILE
+===================================================== */
+
+.cp-dashboard-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 13px 9px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  background: #0c121a;
+}
+
+.cp-profile-avatar {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(22, 224, 181, 0.1);
+  border: 1px solid rgba(22, 224, 181, 0.18);
+  color: #16e0b5;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.cp-dashboard-profile strong {
+  display: block;
+  margin-bottom: 3px;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.cp-dashboard-profile span {
+  display: block;
+  max-width: 180px;
+  overflow: hidden;
+  color: #697582;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* =====================================================
+   STATS
+===================================================== */
+
+.cp-dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.cp-dashboard-stat-card {
+  position: relative;
+  padding: 22px;
+  min-height: 130px;
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  background: #0c121a;
+  overflow: hidden;
+  transition: 0.2s ease;
+}
+
+.cp-dashboard-stat-card::before {
+  content: "";
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 100px;
+  height: 100px;
+  background: rgba(22, 224, 181, 0.05);
+  border-radius: 50%;
+  filter: blur(20px);
+}
+
+.cp-dashboard-stat-card:hover {
+  border-color: rgba(22, 224, 181, 0.18);
+  transform: translateY(-2px);
+}
+
+.cp-dashboard-stat-card > span {
+  display: block;
+  margin-bottom: 13px;
+  color: #7d8894;
+  font-size: 12px;
+}
+
+.cp-dashboard-stat-card > strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #ffffff;
+  font-size: 25px;
+  line-height: 1;
+}
+
+.cp-dashboard-stat-card > small {
+  color: #697582;
+  font-size: 11px;
+}
+
+.cp-dashboard-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.cp-dashboard-stat-top > span {
+  margin-bottom: 0;
+}
+
+.cp-dashboard-stat-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(22, 224, 181, 0.18);
+  border-radius: 10px;
+  background: rgba(22, 224, 181, 0.08);
+  color: #16e0b5;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.cp-dashboard-stat-card > strong {
+  font-size: 27px;
+  line-height: 1.2;
+}
+
+.cp-dashboard-stat-card > small {
+  display: block;
+  line-height: 1.5;
+}
+
+/* =====================================================
+   SECTIONS
+===================================================== */
+
+.cp-dashboard-section {
+  margin-bottom: 45px;
+}
+
+.cp-dashboard-section-header {
+  margin-bottom: 20px;
+}
+
+.cp-dashboard-section h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 23px;
+  letter-spacing: -0.4px;
+}
+
+/* =====================================================
+   SERVICES
+===================================================== */
+
+.cp-dashboard-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.cp-dashboard-service-card {
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 13px;
+  background: #0c121a;
+  transition: 0.2s ease;
+}
+
+.cp-dashboard-service-card:hover {
+  border-color: rgba(22, 224, 181, 0.2);
+  background: #0d141d;
+  transform: translateY(-3px);
+}
+
+.cp-dashboard-service-icon {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(22, 224, 181, 0.08);
+  border: 1px solid rgba(22, 224, 181, 0.12);
+  color: #16e0b5;
+  font-size: 22px;
+}
+
+.cp-dashboard-service-card h3 {
+  margin: 0 0 9px;
+  color: #ffffff;
+  font-size: 17px;
+}
+
+.cp-dashboard-service-card p {
+  min-height: 40px;
+  margin: 0 0 20px;
+  color: #71808d;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.cp-dashboard-service-card button {
+  padding: 9px 0;
+  border: none;
+  background: transparent;
+  color: #16e0b5;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cp-dashboard-service-card button:hover {
+  color: #ffffff;
+}
+
+/* =====================================================
+   SUBSCRIPTION
+===================================================== */
+
+.cp-subscription-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 27px 30px;
+  border: 1px solid rgba(22, 224, 181, 0.13);
+  border-radius: 14px;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(22, 224, 181, 0.06),
+      rgba(22, 224, 181, 0.015)
+    ),
+    #0c121a;
+}
+
+.cp-subscription-card h2 {
+  margin: 0 0 7px;
+}
+
+.cp-subscription-card p {
+  margin: 0;
+  color: #71808d;
+  font-size: 13px;
+}
+
+.cp-subscription-price {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.cp-subscription-price strong {
+  color: #ffffff;
+  font-size: 27px;
+}
+
+.cp-subscription-price span {
+  margin-left: 5px;
+  color: #697582;
+  font-size: 12px;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1100px) {
+  .cp-dashboard-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cp-dashboard-service-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+  .cp-dashboard-page {
+    flex-direction: column;
+  }
+
+  .cp-dashboard-sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 20px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  }
+
+  .cp-dashboard-logo {
+    padding-bottom: 20px;
+  }
+
+  .cp-dashboard-nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cp-dashboard-logout {
+    margin-top: 15px;
+  }
+
+  .cp-dashboard-content {
+    padding: 30px 22px;
+  }
+
+  .cp-dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 550px) {
+  .cp-dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-dashboard-nav {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-dashboard-header h1 {
+    font-size: 28px;
+  }
+
+  .cp-dashboard-profile {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .cp-subscription-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .cp-subscription-price {
+    text-align: left;
+  }
+}

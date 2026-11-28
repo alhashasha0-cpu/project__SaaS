@@ -1,0 +1,313 @@
+.cp-public-business-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(22, 224, 181, 0.12), transparent 35%),
+    #070b11;
+
+  color: #ffffff;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 20px;
+
+  box-sizing: border-box;
+}
+
+.cp-public-business-wrapper {
+  width: 100%;
+  max-width: 460px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cp-public-business-brand {
+  font-size: 22px;
+  font-weight: 700;
+
+  margin-bottom: 24px;
+
+  letter-spacing: -0.5px;
+}
+
+.cp-public-business-brand span:first-child {
+  color: #16e0b5;
+  margin-right: 5px;
+}
+
+.cp-public-business-brand span:last-child {
+  color: #16e0b5;
+}
+
+.cp-public-business-card {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 42px 32px;
+
+  border-radius: 28px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.07),
+    rgba(255, 255, 255, 0.025)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.45),
+    0 0 50px rgba(22, 224, 181, 0.06);
+
+  text-align: center;
+
+  backdrop-filter: blur(18px);
+}
+
+.cp-public-business-avatar {
+  width: 96px;
+  height: 96px;
+
+  margin: 0 auto 20px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 36px;
+  font-weight: 700;
+
+  color: #070b11;
+
+  background: #16e0b5;
+
+  box-shadow:
+    0 0 0 8px rgba(22, 224, 181, 0.08),
+    0 15px 35px rgba(22, 224, 181, 0.2);
+}
+
+.cp-public-business-card h1 {
+  margin: 0;
+
+  font-size: 30px;
+  font-weight: 700;
+
+  letter-spacing: -0.8px;
+}
+
+.cp-public-business-job {
+  margin: 8px 0 0;
+
+  color: #16e0b5;
+
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.cp-public-business-line {
+  width: 100%;
+
+  height: 1px;
+
+  margin: 28px 0;
+
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.cp-public-business-info {
+  display: flex;
+  flex-direction: column;
+
+  gap: 14px;
+
+  text-align: left;
+}
+
+.cp-public-business-info-row {
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  min-height: 24px;
+
+  color: #d8dee7;
+
+  font-size: 14px;
+
+  word-break: break-word;
+}
+
+.cp-public-business-info-row > span:first-child {
+  width: 28px;
+
+  flex-shrink: 0;
+
+  text-align: center;
+}
+
+.cp-public-business-info-row a {
+  color: #d8dee7;
+
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.cp-public-business-info-row a:hover {
+  color: #16e0b5;
+}
+
+.cp-public-business-contact-btn {
+  width: 100%;
+
+  margin-top: 30px;
+
+  padding: 14px 18px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: #16e0b5;
+
+  color: #070b11;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.cp-public-business-contact-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 12px 30px rgba(22, 224, 181, 0.2);
+}
+
+.cp-public-business-footer {
+  margin-top: 22px;
+
+  color: #667080;
+
+  font-size: 12px;
+}
+
+.cp-public-business-footer strong {
+  color: #16e0b5;
+}
+
+.cp-public-business-loading,
+.cp-public-business-error {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #16e0b5;
+
+  font-size: 16px;
+}
+
+@media (max-width: 520px) {
+  .cp-public-business-page {
+    padding: 25px 15px;
+  }
+
+  .cp-public-business-card {
+    padding: 35px 22px;
+
+    border-radius: 22px;
+  }
+
+  .cp-public-business-card h1 {
+    font-size: 26px;
+  }
+
+  .cp-public-business-avatar {
+    width: 82px;
+    height: 82px;
+
+    font-size: 30px;
+  }
+}
+
+.cp-public-business-qr {
+  margin-top: 28px;
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cp-public-business-qr canvas {
+  border-radius: 10px;
+  max-width: 100%;
+  height: auto;
+}
+
+.cp-public-business-qr p {
+  margin: 14px 0 0;
+  color: #7f8998;
+  font-size: 12px;
+}
+
+.cp-public-business-share-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 14px 18px;
+  border: 1px solid rgba(22, 224, 181, 0.35);
+  border-radius: 14px;
+  background: rgba(22, 224, 181, 0.08);
+  color: #16e0b5;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cp-public-business-share-btn:hover {
+  background: rgba(22, 224, 181, 0.15);
+  transform: translateY(-2px);
+}
+
+.cp-business-view-public {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid rgba(22, 224, 181, 0.35);
+  border-radius: 14px;
+  background: rgba(22, 224, 181, 0.08);
+  color: #16e0b5;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cp-business-view-public:hover {
+  background: rgba(22, 224, 181, 0.15);
+  border-color: rgba(22, 224, 181, 0.55);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(22, 224, 181, 0.08);
+}
+
+.cp-public-business-avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+  display: block;
+}
